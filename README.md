@@ -19,5 +19,5 @@ Include your 4 screenshots here with brief captions.
 • Triage success: Confirms triage protocols for Chronic patients are working.
 
  4. Recommendations (The Product Owner Voice)
-1.  De-prioritize Wait-Time Software: The system is already 94% efficient; further investment offers diminishing returns.
-2.  Polyclinic Audit: Launch a "Lean Six Sigma" review of Polyclinic workflows to match ER's procedure velocity (0.73).
+•De-prioritize Wait-Time Software: The system is already 94% efficient; further investment offers diminishing returns.
+•Polyclinic Audit: Launch a "Lean Six Sigma" review of Polyclinic workflows to match ER's procedure velocity (0.73).
